@@ -2239,6 +2239,7 @@ def clear_variables(
             "error": f"Failed to clear variables: {str(e)}"
         }
 
-if __name__ == "__main__":
-    # 启动MCP服务器
+def main():
+    """MCP服务器入口函数"""
     mcp.run(transport="stdio")
+
